@@ -7,7 +7,7 @@
 
 - 👯 I’m in work-study as an engineer at **Vallourec and INSA Hauts-de-France**
 
-- 👨‍💻 All of my projects are available at [glegrand.fr](glegrand.fr)
+- 👨‍💻 All of my projects are available at [glegrand.fr](https://glegrand.fr/)
 
 - 💬 Ask me about **AI, code architecture,**
 
